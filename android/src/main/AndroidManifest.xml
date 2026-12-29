@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- The Push and Events plugins compare theirs, to find a mix of environments. -->
+        <meta-data
+            android:name="ai.xnotify.flutter.events.environment"
+            android:value="${xnotifyEnvironment}" />
+    </application>
+</manifest>
