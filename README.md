@@ -17,7 +17,7 @@ dependencies:
   xnotify_events:
     git:
       url: https://github.com/xnotify-org/xnotify-flutter-events-staging
-      ref: 1.0.0
+      ref: 1.0.1
 
 flutter:
   config:
@@ -27,6 +27,12 @@ flutter:
 The last three lines are for iOS. Flutter 3.41 has Swift packages off, and without them the iOS build stops with "Module 'xnotify_events' not found" or a message that names the plugin.
 
 The plugin isn't on pub.dev, so always install it from this address. In an app with both XNotify plugins, take both from the same environment. Otherwise `initialize` fails with an error that names the two.
+
+To run the plugin's `example` app, clone the repository into a folder with the plugin's name. With any other name, the iOS build stops with "unable to override package".
+
+```sh
+git clone https://github.com/xnotify-org/xnotify-flutter-events-staging xnotify_events
+```
 
 Android finds the native SDK by itself. Only if `android/settings.gradle.kts` uses `PREFER_SETTINGS`, add `maven("https://maven.xnotify.ai")` to the repositories there.
 
@@ -101,4 +107,4 @@ Optional. iOS can then send waiting events while the app is in the background. W
 
 ## Native SDKs in this version
 
-iOS 1.2.10 and Android 1.2.11.
+iOS 1.2.11 and Android 1.2.11.

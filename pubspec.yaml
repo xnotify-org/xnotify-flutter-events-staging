@@ -1,6 +1,6 @@
 name: xnotify_events
 description: "Event tracking for Flutter apps, built on the native XNotify Events SDK."
-version: 1.0.0
+version: 1.0.1
 publish_to: none
 
 environment:

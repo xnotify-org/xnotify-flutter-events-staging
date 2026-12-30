@@ -12,7 +12,7 @@ let package = Package(
     dependencies: [
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
         // The address and version are written by release/set-environment.sh.
-        .package(url: "https://github.com/xnotify-org/xnotify-ios-events-staging", exact: "1.2.10"),
+        .package(url: "https://github.com/xnotify-org/xnotify-ios-events-staging", exact: "1.2.11"),
     ],
     targets: [
         .target(
